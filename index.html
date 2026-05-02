@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#f5efe6" />
+<title>Rallye du Pyla · À la vie et à l'automobile</title>
+<meta name="description" content="Club automobile du bassin d'Arcachon. Rallyes, rendez vous café et sorties privées depuis 2019." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ====== NAV ====== -->
+<header class="nav-wrap">
+  <nav class="nav">
+    <a class="brand" href="#top" aria-label="Rallye du Pyla">
+      <img class="brand-logo" src="assets/logo.avif" alt="Logo Rallye du Pyla">
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#calendrier">Calendrier</a></li>
+      <li><a href="#events">Nos événements</a></li>
+      <li><a href="#adhesion">Adhésion</a></li>
+    </ul>
+
+    <a class="cta-primary nav-cta" href="#adhesion">Rejoindre</a>
+
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="mobile-menu">
+      <ul class="mobile-links">
+        <li><a href="#calendrier">Calendrier</a></li>
+        <li><a href="#events">Nos événements</a></li>
+        <li><a href="#adhesion">Adhésion</a></li>
+      </ul>
+      <a class="cta-primary mobile-cta" href="#adhesion">Rejoindre le club</a>
+    </div>
+  </nav>
+</header>
+
+<!-- ====== HERO ====== -->
+<section id="top" class="hero">
+  <div class="hero-card">
+
+    <div class="hero-slider">
+
+      <img class="hero-logo-overlay" src="assets/logo.avif" alt="" aria-hidden="true">
+
+      <div class="hero-slide is-active" data-cta="Voir le calendrier" data-href="#calendrier">
+        <video class="hero-bg" autoplay muted loop playsinline poster="assets/hero-bg.jpg">
+          <source src="assets/hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="hero-kicker">Club automobile · bassin d'Arcachon</span>
+          <h1 class="hero-title">
+            <span>Rallye <em>du</em></span>
+            <span class="hero-bold">Pyla</span>
+          </h1>
+          <p class="hero-sub"><em>À la vie</em> et à l'automobile.</p>
+        </div>
+      </div>
+
+      <div class="hero-slide" data-cta="Liste d'attente · Espagne" data-href="#contact" data-status="complet">
+        <img class="hero-bg" src="assets/gt-tour/espagne.jpg" alt="" loading="eager">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="hero-kicker">GT Tour 2026 · session 1/3</span>
+          <h2 class="slide-dest">Espagne</h2>
+          <img class="gt-flag-large" src="assets/flag-es.avif" alt="Espagne" aria-hidden="true">
+          <span class="slide-meta">Du 3 au 6 avril 2026</span>
+          <span class="gt-badge gt-badge-full">Complet</span>
+        </div>
+      </div>
+
+      <div class="hero-slide" data-cta="Rejoindre · Portugal Mai" data-href="#contact" data-status="open">
+        <img class="hero-bg" src="assets/gt-tour/portugal-mai.jpg" alt="" loading="eager">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="hero-kicker">GT Tour 2026 · session 2/3</span>
+          <h2 class="slide-dest">Portugal</h2>
+          <img class="gt-flag-large" src="assets/flag-pt.png" alt="Portugal" aria-hidden="true">
+          <span class="slide-meta">Du 22 au 25 mai 2026</span>
+          <span class="gt-badge gt-badge-open">Inscriptions ouvertes</span>
+        </div>
+      </div>
+
+      <div class="hero-slide" data-cta="Rejoindre · Portugal Sept" data-href="#contact" data-status="open">
+        <img class="hero-bg" src="assets/gt-tour/portugal-sept.jpg" alt="" loading="eager">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="hero-kicker">GT Tour 2026 · session 3/3</span>
+          <h2 class="slide-dest">Portugal</h2>
+          <img class="gt-flag-large" src="assets/flag-pt.png" alt="Portugal" aria-hidden="true">
+          <span class="slide-meta">Du 11 au 14 septembre 2026</span>
+          <span class="gt-badge gt-badge-open">Inscriptions ouvertes</span>
+        </div>
+      </div>
+
+    <button class="hero-arrow hero-prev" type="button" aria-label="Slide précédent">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="hero-arrow hero-next" type="button" aria-label="Slide suivant">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <div class="hero-dots"></div>
+
+    <div class="hero-cta">
+      <a class="cta-ghost cta-lg" href="#adhesion">Adhésion</a>
+      <a class="cta-primary cta-lg cta-onhero" id="join-cta" href="#calendrier">
+        <span data-cta-text>Voir le calendrier</span>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    </div><!-- /.hero-slider -->
+
+  </div>
+</section>
+
+<!-- ====== CALENDRIER ====== -->
+<section id="calendrier" class="calendar-sec">
+  <div class="container">
+    <header class="section-head">
+      <span class="kicker">Agenda 2026</span>
+      <h2>Le <em>calendrier</em> du club, mois par mois.</h2>
+    </header>
+
+    <div class="calendar-card">
+
+      <div class="cal-left">
+        <div class="cal-header">
+          <button class="cal-nav" data-dir="-1" aria-label="Mois précédent">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <h3 class="cal-month" data-month></h3>
+          <button class="cal-nav" data-dir="1" aria-label="Mois suivant">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="cal-weekdays" aria-hidden="true">
+          <span>lun</span><span>mar</span><span>mer</span><span>jeu</span><span>ven</span><span>sam</span><span>dim</span>
+        </div>
+        <div class="cal-grid" data-grid></div>
+
+        <div class="cal-legend">
+          <span><i class="dot dot-rallye"></i> Rallyes</span>
+          <span><i class="dot dot-cafe"></i> Cafés et rencontres</span>
+          <span><i class="dot dot-today"></i> Aujourd'hui</span>
+        </div>
+      </div>
+
+      <aside class="cal-right">
+        <span class="kicker">À venir</span>
+        <h3>Prochains rendez vous</h3>
+        <div class="cal-events" data-events></div>
+        <a class="cta-primary cta-lg cta-block" href="#events">
+          Tout voir
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ====== EVENTS ====== -->
+<section id="events" class="events">
+  <div class="container">
+    <header class="section-head">
+      <span class="kicker">Nos rendez vous</span>
+      <h2>Une saison rythmée par <em>six</em> événements signature.</h2>
+    </header>
+
+    <div class="tabs">
+      <button class="tab tab-active" data-filter="all">Tous</button>
+      <button class="tab" data-filter="rallye">Rallyes</button>
+      <button class="tab" data-filter="café">Cafés et rencontres</button>
+    </div>
+
+    <div class="events-grid">
+      <article class="event-card" data-cat="rallye">
+        <div class="event-media">
+          <video muted loop playsinline preload="none">
+            <source src="assets/events/noctambule.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="event-body">
+          <span class="event-meta">Juin · 3 jours</span>
+          <h3>La Noctambule</h3>
+          <p>Rallye crépusculaire au départ d'Arcachon. Phares allumés, asphalte tiède, route choisie pour les longs filés.</p>
+          <a class="event-link" href="#">Détail du parcours</a>
+        </div>
+      </article>
+
+      <article class="event-card" data-cat="café">
+        <div class="event-media">
+          <video muted loop playsinline preload="none">
+            <source src="assets/events/coffee.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="event-body">
+          <span class="event-meta">Tous les premiers dimanches</span>
+          <h3>Les Rallye Pyla Coffee</h3>
+          <p>Café rencontre dominical face au bassin. Capots ouverts, conversation libre, pas de protocole.</p>
+          <a class="event-link" href="#">Prochaine date</a>
+        </div>
+      </article>
+
+      <article class="event-card" data-cat="café">
+        <div class="event-media">
+          <video muted loop playsinline preload="none">
+            <source src="assets/events/apero-capot.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="event-body">
+          <span class="event-meta">Jeudis soir</span>
+          <h3>Apéro Capot</h3>
+          <p>Le rituel de fin de semaine. On ouvre, on regarde, on discute, on écoute le bassin.</p>
+          <a class="event-link" href="#">Lieux et dates</a>
+        </div>
+      </article>
+
+      <article class="event-card" data-cat="rallye">
+        <div class="event-media">
+          <video muted loop playsinline preload="none">
+            <source src="assets/events/gt-tour.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="event-body">
+          <span class="event-meta">Septembre · 4 jours</span>
+          <h3>Le GT Tour</h3>
+          <p>Quatre jours de route choisie, des Pyrénées à l'Aubrac. Étapes en hôtellerie, parcours dessiné pour les courbes.</p>
+          <a class="event-link" href="#">Édition 2026</a>
+        </div>
+      </article>
+
+      <article class="event-card" data-cat="café">
+        <div class="event-media">
+          <video muted loop playsinline preload="none">
+            <source src="assets/events/paddock.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="event-body">
+          <span class="event-meta">Mensuel</span>
+          <h3>Paddock café</h3>
+          <p>Le rendez vous des collectionneurs. Visite guidée d'une collection privée, un thème à chaque édition.</p>
+          <a class="event-link" href="#">Calendrier</a>
+        </div>
+      </article>
+
+      <article class="event-card" data-cat="rallye">
+        <div class="event-media">
+          <video muted loop playsinline preload="none">
+            <source src="assets/events/chapeaux.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="event-body">
+          <span class="event-meta">Octobre · 1 journée</span>
+          <h3>Les Chapeaux de Roues</h3>
+          <p>Sortie sportive sur circuit fermé. Coaching, instructeur officiel, gomme chaude et chronos.</p>
+          <a class="event-link" href="#">Conditions d'accès</a>
+        </div>
+      </article>
+
+      <article class="event-card event-featured" data-cat="café">
+        <div class="event-media">
+          <img src="assets/hero-car.jpg" alt="">
+        </div>
+        <div class="event-body">
+          <span class="event-meta">Décembre · soirée</span>
+          <h3>Dîner de Noël</h3>
+          <p>La fin de saison du club, autour d'une table. Un moment hors automobile, pour célébrer l'année écoulée et ouvrir la suivante. Tenue de soirée, voitures à l'abri.</p>
+          <a class="event-link" href="#">Édition 2026</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ====== SAISON ====== -->
+<section id="saison" class="saison">
+  <div class="container saison-grid">
+
+    <div class="saison-text">
+      <span class="kicker">Saison 2026</span>
+      <h2>Ce que vous trouvez<br/>dans <em>l'année</em>.</h2>
+      <p class="lead">L'agenda du club tient sur une carte postale. Six rendez vous fixes, une dizaine de sorties confidentielles, et la liberté de proposer la sienne quand l'envie monte.</p>
+
+      <ul class="checklist">
+        <li>Rallyes thématiques sur le bassin et l'arrière pays</li>
+        <li>Sorties privées sur mesure pour les adhérents</li>
+        <li>Coaching circuit avec un instructeur diplômé</li>
+        <li>Compatible GT, classic et youngtimer</li>
+        <li>Étapes signature au pied de la dune</li>
+        <li>Tarifs négociés sur les hôtels et les ateliers</li>
+      </ul>
+
+      <a class="cta-primary cta-lg" href="#adhesion">
+        Rejoindre le club
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <figure class="saison-figure">
+      <img src="assets/dune-pilat.jpg" alt="Dune du Pilat">
+      <figcaption>La dune, point d'ancrage du club depuis la première sortie de 2019.</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ====== GALERIE ====== -->
+<section id="galerie" class="gallery">
+  <div class="container">
+    <header class="section-head">
+      <span class="kicker">Galerie</span>
+      <h2>Quelques pages du <em>carnet</em>.</h2>
+    </header>
+
+    <div class="gallery-grid">
+      <a class="g-item g1" href="#" aria-label="Photo 1"><img src="assets/gallery/g1.jpg" alt=""></a>
+      <a class="g-item g2" href="#" aria-label="Photo 2"><img src="assets/gallery/g2.jpg" alt=""></a>
+      <a class="g-item g3" href="#" aria-label="Photo 3"><img src="assets/gallery/g3.jpg" alt=""></a>
+      <a class="g-item g4" href="#" aria-label="Photo 4"><img src="assets/gallery/g4.jpg" alt=""></a>
+      <a class="g-item g5" href="#" aria-label="Photo 5"><img src="assets/gallery/g5.jpg" alt=""></a>
+      <a class="g-item g6" href="#" aria-label="Photo 6"><img src="assets/gallery/g6.jpg" alt=""></a>
+    </div>
+  </div>
+</section>
+
+<!-- ====== ADHESION ====== -->
+<section id="adhesion" class="adhesion">
+  <div class="container">
+    <header class="section-head">
+      <span class="kicker">Adhésion</span>
+      <h2>Devenez <em>membre</em>.</h2>
+    </header>
+    <p class="adhesion-intro">N'hésitez plus et rejoignez notre club pour vivre une incroyable aventure. Pour toutes questions supplémentaires, nous sommes joignables dans la rubrique Contact.</p>
+
+    <div class="pricing-grid">
+
+      <div class="pricing-card">
+        <div class="pricing-top">
+          <h3>Adhésion 2026</h3>
+          <div class="pricing-price"><span class="pricing-num">120<em>€</em></span></div>
+          <p>Pour les nouveaux membres, deux cooptations de membres actuels sont nécessaires afin de rejoindre le club.</p>
+          <span class="pricing-validity">Valable 12 mois</span>
+          <a class="cta-primary cta-lg cta-block" href="#contact">Sélectionner</a>
+        </div>
+        <ul class="pricing-perks">
+          <li>Tarifs préférentiels (GT Tour, Chapeaux de Roues...)</li>
+          <li>Balades privées</li>
+          <li>Petit déjeuner offert lors des rdv mensuels</li>
+          <li>After-work, déjeuner, dîner dans des lieux insolites</li>
+          <li>Garden party dans des lieux uniques et privilégiés</li>
+        </ul>
+      </div>
+
+      <div class="pricing-card pricing-accent">
+        <div class="pricing-top">
+          <h3>Adhésion 2026 <span class="pricing-tag">- de 25 ans</span></h3>
+          <div class="pricing-price"><span class="pricing-num">60<em>€</em></span></div>
+          <p>Réservée aux membres de moins de 25 ans (justificatif demandé). Pour les nouveaux membres, deux cooptations de membres actuels seront nécessaires.</p>
+          <span class="pricing-validity">Valable 12 mois</span>
+          <a class="cta-primary cta-lg cta-block" href="#contact">Sélectionner</a>
+        </div>
+        <ul class="pricing-perks">
+          <li>Tarifs préférentiels (GT Tour, Chapeaux de Roues...)</li>
+          <li>Balades privées</li>
+          <li>Petit déjeuner offert lors des rdv mensuels</li>
+          <li>After-work, déjeuner, dîner dans des lieux insolites</li>
+          <li>Garden party dans des lieux uniques et privilégiés</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="adhesion-contact"><a href="tel:0610453392">ou nous appeler au 06 10 45 33 92</a></p>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer id="contact" class="foot">
+  <div class="container foot-grid">
+
+    <div class="foot-brand">
+      <a class="brand brand-foot" href="#top">
+        <img class="brand-logo" src="assets/logo.avif" alt="Logo Rallye du Pyla">
+        <span class="brand-text">Rallye <em>du</em> Pyla</span>
+      </a>
+      <p class="foot-sub">À la vie et à l'automobile. Pyla sur Mer, bassin d'Arcachon.</p>
+    </div>
+
+    <nav class="foot-nav">
+      <h5>Le club</h5>
+      <a href="#calendrier">Calendrier</a>
+      <a href="#events">Nos événements</a>
+      <a href="#adhesion">Adhésion</a>
+      <a href="#adhesion">Adhésions</a>
+      <a href="#">Boutique</a>
+    </nav>
+
+    <nav class="foot-nav">
+      <h5>Contact</h5>
+      <a href="tel:0610453392">06 10 45 33 92</a>
+      <a href="mailto:contact@rallyedupyla.fr">contact@rallyedupyla.fr</a>
+      <span>Pyla sur Mer, 33115</span>
+    </nav>
+
+    <nav class="foot-nav">
+      <h5>Réseaux</h5>
+      <a href="https://www.instagram.com/rallye_du_pyla/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/RallyeduPyla" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.youtube.com/@rallyedupyla6215" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://fr.linkedin.com/company/rallye-du-pyla" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+
+  </div>
+  <div class="container foot-bottom">
+    <span>© 2026 Rallye du Pyla. Tous droits réservés.</span>
+    <span>Conçu sur les rives du bassin par BassinWebFlow.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
